@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Account — Emilia's Graces</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg eg-navbar" aria-label="Main navigation">
+    <div class="container">
+     <a class="navbar-brand" href="index.html">
+      <img src="logos/eg-full-brown.svg" alt="Emilia's Graces" class="navbar-logo" />
+    </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="eg-navbar-search ms-lg-3">
+          <img src="icons/search.png" class="search-icon" alt="" />
+          <input type="search" placeholder="Search granola..." aria-label="Search" />
+        </div>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="wholesale.html">Wholesale</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item ms-2">
+            <a href="cart.html" class="nav-icon-link" aria-label="Cart">
+              <img src="icons/shopping-cart.png" alt="" />
+              <span class="cart-badge">0</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="profile.html" class="nav-icon-link active" aria-label="Profile">
+              <img src="icons/profile.png" alt="" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <a href="index.html">Home</a> &nbsp;/&nbsp; <span>My Account</span>
+    </div>
+  </div>
+
+  <main style="padding:3rem 0 6rem;background:var(--cream);">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+
+        <!-- SIDEBAR -->
+        <div class="col-lg-3">
+          <div class="profile-sidebar">
+            <div class="profile-avatar">
+              <div class="profile-avatar-circle">👤</div>
+              <div class="profile-name">Sarah M.</div>
+              <div class="profile-email">sarah@email.com</div>
+            </div>
+            <nav class="profile-nav">
+              <a href="#orders" class="profile-nav-item active" onclick="showTab('orders', this)">
+                📦 &nbsp; Order History
+              </a>
+              <a href="#subscription" class="profile-nav-item" onclick="showTab('subscription', this)">
+                🔁 &nbsp; My Subscription
+              </a>
+              <a href="#details" class="profile-nav-item" onclick="showTab('details', this)">
+                👤 &nbsp; Account Details
+              </a>
+              <a href="#addresses" class="profile-nav-item" onclick="showTab('addresses', this)">
+                📍 &nbsp; Saved Addresses
+              </a>
+              <a href="#" class="profile-nav-item" style="color:var(--magenta);">
+                🚪 &nbsp; Sign Out
+              </a>
+            </nav>
+          </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="col-lg-9">
+
+          <!-- ORDER HISTORY TAB -->
+          <div id="orders" class="profile-tab">
+            <div class="profile-content-box">
+              <h2 style="font-family:var(--font-display);font-size:var(--text-xl);font-weight:700;color:var(--ink);margin-bottom:1.5rem;">
+                Order History
+              </h2>
+              <div class="order-item">
+                <div style="flex:1;min-width:0;">
+                  <div style="font-weight:600;color:var(--charcoal);font-size:var(--text-sm);">Order #EG-2024-0312</div>
+                  <div style="font-size:var(--text-xs);color:var(--muted);margin-top:0.15rem;">March 12, 2024 · 2 items · $47.98</div>
+                  <div style="font-size:var(--text-xs);color:var(--muted);margin-top:0.15rem;">Creme Brulee Granola, Maple Pecan Granola</div>
+                </div>
+                <span class="order-status order-status-delivered">Delivered</span>
+                <a href="#" style="font-size:var(--text-xs);color:var(--magenta);margin-left:1rem;font-weight:600;white-space:nowrap;">View →</a>
+              </div>
+              <div class="order-item">
+                <div style="flex:1;min-width:0;">
+                  <div style="font-weight:600;color:var(--charcoal);font-size:var(--text-sm);">Order #EG-2024-0228</div>
+                  <div style="font-size:var(--text-xs);color:var(--muted);margin-top:0.15rem;">Feb 28, 2024 · 1 item · $13.99</div>
+                  <div style="font-size:var(--text-xs);color:var(--muted);margin-top:0.15rem;">Happy Hemp Heart Granola</div>
+                </div>
+                <span class="order-status order-status-delivered">Delivered</span>
+                <a href="#" style="font-size:var(--text-xs);color:var(--magenta);margin-left:1rem;font-weight:600;white-space:nowrap;">View →</a>
+              </div>
+              <div class="order-item">
+                <div style="flex:1;min-width:0;">
+                  <div style="font-weight:600;color:var(--charcoal);font-size:var(--text-sm);">Order #EG-2024-0401</div>
+                  <div style="font-size:var(--text-xs);color:var(--muted);margin-top:0.15rem;">April 1, 2024 · 3 items · $63.99</div>
+                  <div style="font-size:var(--text-xs);color:var(--muted);margin-top:0.15rem;">Maple Cinnamon 6-Pack</div>
+                </div>
+                <span class="order-status order-status-processing">Processing</span>
+                <a href="#" style="font-size:var(--text-xs);color:var(--magenta);margin-left:1rem;font-weight:600;white-space:nowrap;">View →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUBSCRIPTION TAB -->
+          <div id="subscription" class="profile-tab" style="display:none;">
+            <div class="profile-content-box">
+              <h2 style="font-family:var(--font-display);font-size:var(--text-xl);font-weight:700;color:var(--ink);margin-bottom:1.5rem;">
+                My Subscription
+              </h2>
+              <div style="background:var(--olive-tint);border:1.5px solid var(--olive);border-radius:var(--r-xl);padding:2rem;margin-bottom:1.5rem;">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;">
+                  <div>
+                    <div style="font-family:var(--font-display);font-weight:700;color:var(--olive);font-size:var(--text-lg);margin-bottom:0.25rem;">
+                      Monthly Subscription — Active
+                    </div>
+                    <div style="font-size:var(--text-sm);color:var(--muted);">Next delivery: April 28, 2024 · Creme Brulee + Maple Cinnamon</div>
+                    <div style="font-size:var(--text-sm);color:var(--green-dark);font-weight:600;margin-top:0.25rem;">Saving 15% every order</div>
+                  </div>
+                  <div class="d-flex gap-2 flex-wrap">
+                    <button class="btn-eg btn-brown btn-sm">Pause</button>
+                    <a href="subscribe.html" class="btn-eg btn-amber-outline btn-sm">Manage →</a>
+                  </div>
+                </div>
+              </div>
+              <p style="font-size:var(--text-sm);color:var(--muted);">
+                Want to add more flavors or change your frequency? <a href="subscribe.html" style="color:var(--magenta);font-weight:600;">Manage your subscription →</a>
+              </p>
+            </div>
+          </div>
+
+          <!-- ACCOUNT DETAILS TAB -->
+          <div id="details" class="profile-tab" style="display:none;">
+            <div class="profile-content-box">
+              <h2 style="font-family:var(--font-display);font-size:var(--text-xl);font-weight:700;color:var(--ink);margin-bottom:1.5rem;">
+                Account Details
+              </h2>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="form-field">
+                    <label>First Name</label>
+                    <input type="text" value="Sarah" />
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="form-field">
+                    <label>Last Name</label>
+                    <input type="text" value="M." />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-field">
+                    <label>Email Address</label>
+                    <input type="email" value="sarah@email.com" />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-field">
+                    <label>New Password (leave blank to keep current)</label>
+                    <input type="password" placeholder="••••••••" />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button class="btn-eg btn-orange">Save Changes</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ADDRESSES TAB -->
+          <div id="addresses" class="profile-tab" style="display:none;">
+            <div class="profile-content-box">
+              <h2 style="font-family:var(--font-display);font-size:var(--text-xl);font-weight:700;color:var(--ink);margin-bottom:1.5rem;">
+                Saved Addresses
+              </h2>
+              <div style="background:var(--parchment);border:1.5px solid var(--linen);border-radius:var(--r-xl);padding:1.5rem;margin-bottom:1rem;">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;">
+                  <div>
+                    <div style="font-weight:600;color:var(--charcoal);font-size:var(--text-sm);margin-bottom:0.35rem;">Home <span style="font-size:0.65rem;background:var(--green-tint);color:var(--green-dark);padding:0.15rem 0.5rem;border-radius:var(--r-pill);font-weight:700;margin-left:0.5rem;">DEFAULT</span></div>
+                    <div style="font-size:var(--text-sm);color:var(--muted);line-height:1.75;">
+                      Sarah M.<br />123 Main Street, Apt 4B<br />Burlington, VT 05401
+                    </div>
+                  </div>
+                  <div class="d-flex gap-2">
+                    <button class="btn-eg btn-brown btn-sm">Edit</button>
+                    <button class="btn-eg btn-brown btn-sm">Remove</button>
+                  </div>
+                </div>
+              </div>
+              <button class="btn-eg btn-magenta-outline btn-sm">+ Add New Address</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+   <!-- FAQ CTA -->
+<div class="faq-cta-bar">
+  <div class="container">
+    <a href="faq.html" class="btn-faq-cta">Questions? Visit our FAQ</a>
+  </div>
+</div>    <!-- FOOTER -->
+  <footer class="eg-footer" aria-label="Site footer">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="row g-5">
+        <div class="col-lg-4">
+           <img src="logos/eg-full-beige.svg" alt="Emilia's Graces" class="footer-logo" />
+          <p class="footer-tagline">Small-batch, certified gluten-free granola made with whole ingredients and genuine care.</p>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="#" class="social-icon" aria-label="Pinterest">📌</a>
+          </div>
+          <div class="footer-gf-badge">🌾 Certified Gluten-Free</div>
+        </div>
+        <div class="col-sm-4 col-lg-2 offset-lg-1">
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Flavors</a></li>
+            <li><a href="products/creme-brulee.html">Creme Brulee</a></li>
+            <li><a href="products/maple-cinnamon.html">Maple Cinnamon</a></li>
+            <li><a href="products/maple-pecan.html">Maple Pecan</a></li>
+            <li><a href="products/happy-hemp.html">Happy Hemp</a></li>
+            <li><a href="products/health-nut.html">Health Nut</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html">Meet Emilia</a></li>
+            <li><a href="wholesale.html">Wholesale</a></li>
+            <li><a href="about.html">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Info</div>
+          <ul class="footer-links">
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Allergen Info</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="cart.js"></script>
+  <script>
+    function showTab(id, el) {
+      event.preventDefault();
+      document.querySelectorAll('.profile-tab').forEach(t => t.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+      document.querySelectorAll('.profile-nav-item').forEach(n => n.classList.remove('active'));
+      el.classList.add('active');
+    }
+    const nav = document.querySelector('.eg-navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+  </script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emilia's Graces — Small-Batch Gluten-Free Granola</title>
+  <meta name="description" content="Certified gluten-free, small-batch granola made with wholesome ingredients. Available for individual orders and university dining programs." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg eg-navbar" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+      <img src="logos/eg-full-brown.svg" alt="Emilia's Graces" class="navbar-logo" />
+    </a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="eg-navbar-search ms-lg-3">
+          <img src="icons/search.png" class="search-icon" alt="" />
+          <input type="search" placeholder="Search granola..." aria-label="Search" />
+        </div>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="wholesale.html">Wholesale</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item ms-2">
+            <a href="cart.html" class="nav-icon-link" aria-label="Cart">
+              <img src="icons/shopping-cart.png" alt="" />
+              <span class="cart-badge">0</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+              <img src="icons/profile.png" alt="" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero-section bg-parchment" aria-label="Hero">
+      <div class="container hero-inner">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="hero-text-col">
+              <div class="hero-badge">
+                <span class="badge-dot">🌾</span>
+                Certified Gluten-Free &nbsp;·&nbsp; Woman-Owned
+              </div>
+              <h1 class="hero-headline">
+                Granola That Actually
+                <span class="line-italic">Tastes Like More.</span>
+              </h1>
+              <p class="hero-sub">
+                Real ingredients. Real flavor. Crafted in small batches so every bag arrives fresh, wholesome, and worth savoring — whether you're fueling a morning run or feeding a campus dining hall.
+              </p>
+              <div class="hero-cta-row">
+                <a href="shop.html" class="btn-eg btn-terra btn-lg">Shop Now</a>
+                <a href="wholesale.html" class="btn-eg btn-navy btn-lg">Partner With Us</a>
+              </div>
+              <div class="hero-stats">
+                <div>
+                  <div class="hero-stat-num">5</div>
+                  <div class="hero-stat-label">Flavors</div>
+                </div>
+                <div>
+                  <div class="hero-stat-num">100%</div>
+                  <div class="hero-stat-label">Gluten-Free</div>
+                </div>
+                <div>
+                  <div class="hero-stat-num">Small</div>
+                  <div class="hero-stat-label">Batch</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 order-1 order-lg-2">
+            <div class="hero-img-col">
+              <div class="hero-img-frame">
+                <img src="images/bowl.png"
+                  alt="Berry smoothie topped with Emilia's Graces granola"
+                  loading="eager" />
+              </div>
+              <div class="hero-float-card">
+                <div class="fc-num">12 oz</div>
+                <div class="fc-label">per bag · ships fresh</div>
+              </div>
+              <div class="hero-float-badge">
+                <div class="fb-icon">🎓</div>
+                <div class="fb-text">Campus<br>Ready</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section id="featured" class="bg-cream section-py" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="eyebrow">Signature Flavors</span>
+          <h2 id="featured-title">Fan Favorites</h2>
+          <p class="lead mx-auto mt-3" style="max-width:48ch;">
+            The flavors that keep our customers coming back — each crafted from thoughtfully sourced, certified gluten-free ingredients.
+          </p>
+        </div>
+        <div class="row g-4">
+
+          <div class="row g-4">
+
+  <!-- Creme Brulee -->
+  <div class="col-md-4">
+    <div class="shop-card card-clickable" data-product-id="creme-brulee" onclick="goToProduct('products/creme-brulee.html', event)">
+      <div class="shop-card-img">
+        <img src="images/creme-brulee.png" alt="Creme Brulee Granola" loading="lazy" />
+        <span class="shop-card-badge">Best Seller</span>
+      </div>
+      <div class="shop-card-body">
+        <div class="d-flex gap-2 mb-2">
+          <span class="tag-pill gluten-free">GF Certified</span>
+          <span class="tag-pill">Classic</span>
+        </div>
+        <span class="shop-card-name">Creme Brulee Granola</span>
+        <div class="shop-card-footer">
+          <div class="shop-card-price">$12.99</div>
+          <button id="atc-creme-brulee" class="btn-add-cart"
+            onclick="event.stopPropagation(); EGCart.addItem('creme-brulee','Creme Brulee Granola',12.99,'images/creme-brulee.png')">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Maple Cinnamon -->
+  <div class="col-md-4">
+    <div class="shop-card card-clickable" data-product-id="maple-cinnamon" onclick="goToProduct('products/maple-cinnamon.html', event)">
+      <div class="shop-card-img">
+        <img src="images/maple-cinnamon.png" alt="Maple Cinnamon Granola" loading="lazy" />
+      </div>
+      <div class="shop-card-body">
+        <div class="d-flex gap-2 mb-2">
+          <span class="tag-pill gluten-free">GF Certified</span>
+          <span class="tag-pill">Classic</span>
+        </div>
+        <span class="shop-card-name">Maple Cinnamon Granola</span>
+        <div class="shop-card-footer">
+          <div class="shop-card-price">$12.99</div>
+          <button id="atc-maple-cinnamon" class="btn-add-cart"
+            onclick="event.stopPropagation(); EGCart.addItem('maple-cinnamon','Maple Cinnamon Granola',12.99,'images/maple-cinnamon.png')">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Happy Hemp Heart -->
+  <div class="col-md-4">
+    <div class="shop-card card-clickable" data-product-id="happy-hemp" onclick="goToProduct('products/happy-hemp.html', event)">
+      <div class="shop-card-img">
+        <img src="images/happy-hemp.webp" alt="Happy Hemp Heart Granola" loading="lazy" />
+        <span class="shop-card-badge" style="background:var(--green);">New</span>
+      </div>
+      <div class="shop-card-body">
+        <div class="d-flex gap-2 mb-2">
+          <span class="tag-pill gluten-free">GF Certified</span>
+          <span class="tag-pill">Protein</span>
+        </div>
+        <span class="shop-card-name">Happy Hemp Heart Granola</span>
+        <div class="shop-card-footer">
+          <div class="shop-card-price">$13.99</div>
+          <button id="atc-happy-hemp" class="btn-add-cart"
+            onclick="event.stopPropagation(); EGCart.addItem('happy-hemp','Happy Hemp Heart Granola',13.99,'images/happy-hemp.webp')">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+        </div>
+        <div class="text-center mt-5">
+          <a href="shop.html" class="btn-eg btn-amber-outline">See All 5 Flavors →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY WE'RE DIFFERENT -->
+    <section class="bg-parchment section-py" aria-labelledby="why-title">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="eyebrow">Why We're Different</span>
+          <h2 id="why-title">Made With Purpose,<br>Every Single Batch</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-card">
+              <div class="feature-icon fi-terra">🌾</div>
+              <h4>Certified Gluten-Free</h4>
+              <p>Every ingredient is carefully selected and tested. Our kitchen follows strict gluten-free protocols — no cross-contamination, no compromises.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-card">
+              <div class="feature-icon fi-amber">🫙</div>
+              <h4>Small-Batch Crafted</h4>
+              <p>We never mass-produce. Every bag is made in small batches to preserve freshness, quality, and that unmistakable homemade character.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-card">
+              <div class="feature-icon fi-coral">✨</div>
+              <h4>Woman-Owned Business</h4>
+              <p>Founded and operated by Jeannette, a passionate baker who built this brand around the belief that eating well should feel joyful.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="feature-card">
+              <div class="feature-icon fi-navy">🎓</div>
+              <h4>University-Ready Bulk Options</h4>
+              <p>We partner with campus dining programs to bring wholesome, inclusive options to students everywhere. Wholesale orders available.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER SPOTLIGHT -->
+    <section class="bg-cream section-py" aria-labelledby="founder-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="founder-img-wrap">
+              <img src="images/founder.jpg" alt="Emilia, founder of Emilia's Graces, hand-packaging granola" loading="lazy" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow">The Founder</span>
+            <span class="accent-bar d-block mt-2"></span>
+            <h2 id="founder-title">Made by Hand.<br><em>Driven by Heart.</em></h2>
+            <p class="mt-4" style="line-height:1.85;">
+              Emilia's Graces began the way all great food does — in a home kitchen, with a real need. After years of struggling to find gluten-free snacks that were actually delicious, Emilia decided to make her own. What started as weekend batches for friends and family quickly grew into something more.
+            </p>
+            <p style="line-height:1.85;">
+              Today, every bag is still weighed, sealed, and inspected by hand. Emilia remains personally involved in every recipe, every batch, and every order that leaves the kitchen. That dedication isn't a brand promise — it's just how she works.
+            </p>
+            <div class="pull-quote">
+              <blockquote>"I wanted granola that tasted like it was made with love — because people with dietary restrictions deserve food that's exciting, not apologetic."</blockquote>
+              <cite>— Emilia, Founder</cite>
+            </div>
+            <a href="about.html" class="btn-eg btn-amber-outline">Read Our Full Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Ways to Granola -->
+<section class="bg-parchment section-py" aria-labelledby="ways-title">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="eyebrow">Endless Possibilities</span>
+      <h2 id="ways-title">Ways to Granola</h2>
+      <p class="lead mx-auto mt-3" style="max-width:48ch;">
+        One granola, five delicious ideas. Here's how our customers are using Emilia's Graces every day.
+      </p>
+    </div>
+    <div class="row g-4">
+
+      <!-- Yogurt Bowl -->
+      <div class="col-md-4 col-lg">
+        <a href="recipes.html#yogurt-bowl" class="way-card">
+          <div class="way-card-img">
+            <img src="images/yogurtbowl.jpg" alt="Yogurt Bowl" loading="lazy" />
+          </div>
+          <div class="way-card-body">
+            <span class="way-card-title">Yogurt Bowl</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Smoothie Bowl -->
+      <div class="col-md-4 col-lg">
+        <a href="recipes.html#smoothie-bowl" class="way-card">
+          <div class="way-card-img">
+            <img src="images/smoothiebowl.jpg" alt="Smoothie Bowl" loading="lazy" />
+          </div>
+          <div class="way-card-body">
+            <span class="way-card-title">Smoothie Bowl</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Snack Mix -->
+      <div class="col-md-4 col-lg">
+        <a href="recipes.html#snack-mix" class="way-card">
+          <div class="way-card-img">
+            <img src="images/trailmix.jpg" alt="Snack Mix" loading="lazy" />
+          </div>
+          <div class="way-card-body">
+            <span class="way-card-title">Snack Mix</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Baking -->
+      <div class="col-md-4 col-lg">
+        <a href="recipes.html#baking" class="way-card">
+          <div class="way-card-img">
+            <img src="images/granolabar.jpg" alt="Baking" loading="lazy" />
+          </div>
+          <div class="way-card-body">
+            <span class="way-card-title">Baking</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Dessert -->
+      <div class="col-md-4 col-lg">
+        <a href="recipes.html#dessert" class="way-card">
+          <div class="way-card-img">
+            <img src="images/cookie.jpg" alt="Dessert" loading="lazy" />
+          </div>
+          <div class="way-card-body">
+            <span class="way-card-title">Dessert</span>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="text-center mt-5">
+      <a href="recipes.html" class="btn-eg btn-green-outline">Browse All Recipes →</a>
+    </div>
+  </div>
+</section>
+    <!-- WHOLESALE CTA -->
+    <section class="wholesale-section-light section-py" aria-labelledby="univ-title" id="wholesale">
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="eyebrow eyebrow-light">Campus Dining &amp; Wholesale</span>
+            <h2 class="mt-2 mb-4" style="color:var(--white);" id="univ-title">Bring Emilia's Graces<br>to Your Campus</h2>
+            <p class="lead lead-white mb-4" style="max-width:52ch;">
+              Campus dining programs are choosing Emilia's Graces to meet the growing demand for certified gluten-free options that students actually want to eat.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="ws-pill">✓ Certified Gluten-Free</span>
+              <span class="ws-pill">✓ Flexible Bulk Pricing</span>
+              <span class="ws-pill">✓ Custom Labeling</span>
+              <span class="ws-pill">✓ Reliable Delivery</span>
+              <span class="ws-pill">✓ Woman-Owned Partner</span>
+            </div>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="wholesale.html" class="btn-eg btn-ghost btn-lg">Request Wholesale Info</a>
+              <a href="about.html" class="btn-eg btn-ghost btn-lg">Learn More About Us</a>
+            </div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="ws-stats-box">
+              <div class="ws-stat-num">50+</div>
+              <div class="ws-stat-label">Campus dining locations served</div>
+              <div class="ws-divider"></div>
+              <div class="ws-stat-num">5,000+</div>
+              <div class="ws-stat-label">Students enjoying Emilia's Graces every week</div>
+              <div class="ws-divider"></div>
+              <div class="ws-stat-num">100%</div>
+              <div class="ws-stat-label">Certified gluten-free in every wholesale order</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- FAQ CTA -->
+<section class="faq-cta-bar">
+  <a href="faq.html" class="btn-faq-cta">Questions? Visit our FAQ</a>
+</section>
+  <!-- FOOTER -->
+  <footer class="eg-footer" aria-label="Site footer">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <img src="logos/eg-full-beige.svg" alt="Emilia's Graces" class="footer-logo" />
+          <p class="footer-tagline">Small-batch, certified gluten-free granola made with whole ingredients and genuine care.</p>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="#" class="social-icon" aria-label="Pinterest">📌</a>
+          </div>
+          <div class="footer-gf-badge">🌾 Certified Gluten-Free</div>
+        </div>
+        <div class="col-sm-4 col-lg-2 offset-lg-1">
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Flavors</a></li>
+            <li><a href="products/creme-brulee.html">Creme Brulee</a></li>
+            <li><a href="products/maple-cinnamon.html">Maple Cinnamon</a></li>
+            <li><a href="products/maple-pecan.html">Maple Pecan</a></li>
+            <li><a href="products/happy-hemp.html">Happy Hemp</a></li>
+            <li><a href="products/health-nut.html">Health Nut</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html">Meet Emilia</a></li>
+            <li><a href="wholesale.html">Wholesale</a></li>
+            <li><a href="about.html">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Info</div>
+          <ul class="footer-links">
+            <li><a href="faq.html">Shipping &amp; Returns</a></li>
+            <li><a href="faq.html">Allergen Info</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="faq.html">Contact Us</a></li>
+            <li><a href="faq.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="cart.js"></script>
+  <script>
+    function goToProduct(url, event) {
+      if (event.target.closest('button, a')) return;
+      window.location.href = url;
+    }
+    const nav = document.querySelector('.eg-navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+  </script>
+
+</body>
+</html>

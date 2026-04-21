@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipes — Emilia's Graces</title>
+  <meta name="description" content="Creative ways to use Emilia's Graces granola — from yogurt bowls to baked goods, discover recipes that make every meal a little more special." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg eg-navbar" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+      <img src="logos/eg-full-brown.svg" alt="Emilia's Graces" class="navbar-logo" />
+    </a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="eg-navbar-search ms-lg-3">
+          <img src="icons/search.png" class="search-icon" alt="" />
+          <input type="search" placeholder="Search granola..." aria-label="Search" />
+        </div>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="wholesale.html">Wholesale</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item ms-2">
+            <a href="cart.html" class="nav-icon-link" aria-label="Cart">
+              <img src="icons/shopping-cart.png" alt="" />
+              <span class="cart-badge">0</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+              <img src="icons/profile.png" alt="" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <a href="index.html">Home</a>
+      <span class="mx-2" aria-hidden="true">›</span>
+      <span>Recipes</span>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- PAGE HEADER -->
+    <section class="bg-parchment section-py-sm" aria-labelledby="recipes-title">
+      <div class="container text-center">
+        <span class="eyebrow">Granola, Your Way</span>
+        <h1 id="recipes-title" class="mt-2 mb-3">Recipes</h1>
+        <p class="lead mx-auto" style="max-width:50ch;">
+          One granola, endless ideas. Every recipe below is made with Emilia's Graces — gluten-free, simple to make, and genuinely delicious.
+        </p>
+      </div>
+    </section>
+
+    <!-- RECIPE NAV PILLS -->
+    <div class="bg-cream" style="border-bottom:1px solid var(--linen); padding: 1.25rem 0;">
+      <div class="container">
+        <div class="d-flex flex-wrap gap-2 justify-content-center">
+          <a href="#yogurt-bowl"   class="recipe-nav-pill">Yogurt Bowl</a>
+          <a href="#smoothie-bowl" class="recipe-nav-pill">Smoothie Bowl</a>
+          <a href="#snack-mix"     class="recipe-nav-pill">Snack Mix</a>
+          <a href="#baking"        class="recipe-nav-pill">Baking</a>
+          <a href="#dessert"       class="recipe-nav-pill">Dessert</a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- RECIPE 1 — YOGURT BOWL -->
+    <section id="yogurt-bowl" class="recipe-section bg-cream section-py" aria-labelledby="yogurt-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="recipe-img-wrap">
+              <img src="images/yogurtbowl.jpg" alt="Classic Yogurt Bowl" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow eyebrow-green">5-Minute Breakfast</span>
+            <span class="accent-bar-green d-block"></span>
+            <h2 id="yogurt-title" class="mb-2">Classic Yogurt Bowl</h2>
+            <p class="lead mb-4" style="max-width:50ch;">
+              Creamy yogurt, fresh fruit, and a generous crunch — the bowl that started it all.
+            </p>
+            <div class="row g-4 mb-4">
+              <div class="col-sm-5">
+                <p class="recipe-col-label">Ingredients</p>
+                <ul class="recipe-list">
+                  <li>½ cup Emilia's Graces granola</li>
+                  <li>1 cup Greek yogurt</li>
+                  <li>½ cup fresh berries</li>
+                  <li>1 tbsp honey</li>
+                  <li>Pinch of sea salt</li>
+                </ul>
+              </div>
+              <div class="col-sm-7">
+                <p class="recipe-col-label">Steps</p>
+                <ol class="recipe-steps">
+                  <li>Spoon yogurt into a bowl and smooth into an even layer.</li>
+                  <li>Arrange berries over the yogurt.</li>
+                  <li>Top generously with granola.</li>
+                  <li>Drizzle with honey and a pinch of salt. Serve immediately.</li>
+                </ol>
+              </div>
+            </div>
+            <a href="shop.html" class="btn-eg btn-green">Shop the Granola →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- RECIPE 2 — SMOOTHIE BOWL -->
+    <section id="smoothie-bowl" class="recipe-section bg-parchment section-py" aria-labelledby="smoothie-title">
+      <div class="container">
+        <div class="row align-items-center g-5 flex-lg-row-reverse">
+          <div class="col-lg-5">
+            <div class="recipe-img-wrap">
+              <img src="images/smoothiebowl.jpg" alt="Blueberry Smoothie Bowl" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow">Blended & Beautiful</span>
+            <span class="accent-bar d-block"></span>
+            <h2 id="smoothie-title" class="mb-2">Blueberry Smoothie Bowl</h2>
+            <p class="lead mb-4" style="max-width:50ch;">
+              Thick, vibrant, and topped with the perfect granola crunch. Feels indulgent, eats clean.
+            </p>
+            <div class="row g-4 mb-4">
+              <div class="col-sm-5">
+                <p class="recipe-col-label">Ingredients</p>
+                <ul class="recipe-list">
+                  <li>½ cup Emilia's Graces granola</li>
+                  <li>1 cup frozen blueberries</li>
+                  <li>1 frozen banana</li>
+                  <li>¼ cup coconut milk</li>
+                  <li>Sliced kiwi & coconut flakes to top</li>
+                </ul>
+              </div>
+              <div class="col-sm-7">
+                <p class="recipe-col-label">Steps</p>
+                <ol class="recipe-steps">
+                  <li>Blend blueberries, banana, and coconut milk until thick and smooth. Add more coconut milk only if needed — you want it spoonable.</li>
+                  <li>Pour into a wide, shallow bowl.</li>
+                  <li>Arrange granola, kiwi, and coconut flakes in rows across the top.</li>
+                  <li>Eat right away before the granola softens.</li>
+                </ol>
+              </div>
+            </div>
+            <a href="shop.html" class="btn-eg btn-orange">Shop the Granola →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- RECIPE 3 — SNACK MIX -->
+    <section id="snack-mix" class="recipe-section bg-cream section-py" aria-labelledby="snack-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="recipe-img-wrap">
+              <img src="images/trailmix.jpg" alt="Sweet & Salty Snack Mix" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow eyebrow-green">Trail Mix Upgrade</span>
+            <span class="accent-bar-green d-block"></span>
+            <h2 id="snack-title" class="mb-2">Sweet &amp; Salty Snack Mix</h2>
+            <p class="lead mb-4" style="max-width:50ch;">
+              Skip the bag of chips. This mix goes with you anywhere and keeps you going longer.
+            </p>
+            <div class="row g-4 mb-4">
+              <div class="col-sm-5">
+                <p class="recipe-col-label">Ingredients</p>
+                <ul class="recipe-list">
+                  <li>1 cup Emilia's Graces granola</li>
+                  <li>½ cup roasted almonds</li>
+                  <li>¼ cup dark chocolate chips</li>
+                  <li>¼ cup dried cranberries</li>
+                  <li>Flaky sea salt to taste</li>
+                </ul>
+              </div>
+              <div class="col-sm-7">
+                <p class="recipe-col-label">Steps</p>
+                <ol class="recipe-steps">
+                  <li>Combine all ingredients in a large bowl and toss gently.</li>
+                  <li>Season with a pinch of flaky sea salt.</li>
+                  <li>Portion into small bags or jars for grab-and-go snacking. Keeps for up to 2 weeks in an airtight container.</li>
+                </ol>
+              </div>
+            </div>
+            <a href="shop.html" class="btn-eg btn-green">Shop the Granola →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- RECIPE 4 — BAKING -->
+    <section id="baking" class="recipe-section bg-parchment section-py" aria-labelledby="baking-title">
+      <div class="container">
+        <div class="row align-items-center g-5 flex-lg-row-reverse">
+          <div class="col-lg-5">
+            <div class="recipe-img-wrap">
+              <img src="images/granolabar.jpg" alt="Granola Crunch Bars" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow">Baked Goods</span>
+            <span class="accent-bar d-block"></span>
+            <h2 id="baking-title" class="mb-2">Granola Crunch Bars</h2>
+            <p class="lead mb-4" style="max-width:50ch;">
+              Four ingredients, one pan, zero gluten. These bars are dangerous to have around — in the best way.
+            </p>
+            <div class="row g-4 mb-4">
+              <div class="col-sm-5">
+                <p class="recipe-col-label">Ingredients</p>
+                <ul class="recipe-list">
+                  <li>2 cups Emilia's Graces granola</li>
+                  <li>⅓ cup honey</li>
+                  <li>¼ cup almond butter</li>
+                  <li>¼ tsp vanilla extract</li>
+                  <li>Pinch of sea salt</li>
+                </ul>
+              </div>
+              <div class="col-sm-7">
+                <p class="recipe-col-label">Steps</p>
+                <ol class="recipe-steps">
+                  <li>Preheat oven to 325°F. Line an 8×8 pan with parchment paper.</li>
+                  <li>Warm honey and almond butter in a small saucepan over low heat, stirring until combined. Stir in vanilla and salt.</li>
+                  <li>Pour mixture over granola and stir until evenly coated. Press firmly into the lined pan.</li>
+                  <li>Bake 18–20 minutes until golden. Cool completely before slicing into bars.</li>
+                </ol>
+              </div>
+            </div>
+            <a href="shop.html" class="btn-eg btn-orange">Shop the Granola →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- RECIPE 5 — DESSERT -->
+    <section id="dessert" class="recipe-section bg-cream section-py" aria-labelledby="dessert-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="recipe-img-wrap">
+              <img src="images/cookie.jpg" alt="Granola Cookies" />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="eyebrow eyebrow-green">A Little Treat</span>
+            <span class="accent-bar-green d-block"></span>
+            <h2 id="dessert-title" class="mb-2">Granola Chocolate Chip Cookies</h2>
+            <p class="lead mb-4" style="max-width:50ch;">
+              Chewy, golden, and packed with granola crunch. Better than your average cookie — and gluten-free.
+            </p>
+            <div class="row g-4 mb-4">
+              <div class="col-sm-5">
+                <p class="recipe-col-label">Ingredients</p>
+                <ul class="recipe-list">
+                  <li>1 cup Emilia's Graces granola</li>
+                  <li>1 ripe banana, mashed</li>
+                  <li>¼ cup almond butter</li>
+                  <li>¼ cup chocolate chips</li>
+                  <li>½ tsp cinnamon</li>
+                </ul>
+              </div>
+              <div class="col-sm-7">
+                <p class="recipe-col-label">Steps</p>
+                <ol class="recipe-steps">
+                  <li>Preheat oven to 350°F. Line a baking sheet with parchment paper.</li>
+                  <li>Mix banana, almond butter, and cinnamon together until smooth. Fold in granola and chocolate chips.</li>
+                  <li>Scoop tablespoon-sized rounds onto the sheet and flatten slightly with your palm.</li>
+                  <li>Bake 12–14 minutes until edges are golden. Cool on the pan for 5 minutes before moving.</li>
+                </ol>
+              </div>
+            </div>
+            <a href="shop.html" class="btn-eg btn-green">Shop the Granola →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- BOTTOM CTA -->
+    <section class="wholesale-section section-py-sm" aria-label="Shop granola CTA">
+      <div class="container text-center" style="position:relative;z-index:1;">
+        <span class="eyebrow eyebrow-light">Ready to cook?</span>
+        <h2 class="mt-2 mb-3" style="color:var(--white);">Start with the good stuff.</h2>
+        <p class="lead lead-white mb-4 mx-auto" style="max-width:44ch;">
+          Every recipe above starts with a bag of Emilia's Graces — certified gluten-free, small-batch, and genuinely delicious.
+        </p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+          <a href="shop.html" class="btn-eg btn-orange btn-lg">Shop All Flavors</a>
+          <a href="index.html" class="btn-eg btn-ghost btn-lg">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- FAQ CTA -->
+    <div class="faq-cta-bar">
+      <a href="faq.html" class="btn-faq-cta">Questions? Visit our FAQ</a>
+    </div>
+  <!-- FOOTER -->
+  <footer class="eg-footer" aria-label="Site footer">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="row g-5">
+        <div class="col-lg-4">
+         <img src="logos/eg-full-beige.svg" alt="Emilia's Graces" class="footer-logo" />
+          <p class="footer-tagline">Small-batch, certified gluten-free granola made with whole ingredients and genuine care.</p>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="#" class="social-icon" aria-label="Pinterest">📌</a>
+          </div>
+          <div class="footer-gf-badge">🌾 Certified Gluten-Free</div>
+        </div>
+        <div class="col-sm-4 col-lg-2 offset-lg-1">
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Flavors</a></li>
+            <li><a href="products/creme-brulee.html">Creme Brulee</a></li>
+            <li><a href="products/maple-cinnamon.html">Maple Cinnamon</a></li>
+            <li><a href="products/maple-pecan.html">Maple Pecan</a></li>
+            <li><a href="products/happy-hemp.html">Happy Hemp</a></li>
+            <li><a href="products/health-nut.html">Health Nut</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html">Meet Emilia</a></li>
+            <li><a href="wholesale.html">Wholesale</a></li>
+            <li><a href="about.html">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Info</div>
+          <ul class="footer-links">
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Allergen Info</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="cart.js"></script>
+  <script>
+    const nav = document.querySelector('.eg-navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+  </script>
+
+</body>
+</html>

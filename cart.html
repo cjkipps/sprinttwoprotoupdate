@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart — Emilia's Graces</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg eg-navbar" aria-label="Main navigation">
+    <div class="container">
+     <a class="navbar-brand" href="index.html">
+      <img src="logos/eg-full-brown.svg" alt="Emilia's Graces" class="navbar-logo" />
+    </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="eg-navbar-search ms-lg-3">
+          <img src="icons/search.png" class="search-icon" alt="" />
+          <input type="search" placeholder="Search granola..." aria-label="Search" />
+        </div>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="wholesale.html">Wholesale</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item ms-2">
+            <a href="cart.html" class="nav-icon-link" aria-label="Cart">
+              <img src="icons/shopping-cart.png" alt="" />
+              <span class="cart-badge">0</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+              <img src="icons/profile.png" alt="" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <a href="shop.html">Shop</a> &nbsp;/&nbsp; <span>Your Cart</span>
+    </div>
+  </div>
+
+  <main style="padding:3rem 0 6rem;background:var(--cream);">
+    <div class="container">
+
+      <h1 style="font-family:var(--font-display);font-size:clamp(1.75rem,3vw,2.5rem);font-weight:900;color:var(--ink);margin-bottom:2rem;letter-spacing:-0.025em;">
+        Your Cart
+      </h1>
+
+      <div class="row g-5 align-items-start">
+
+        <!-- CART ITEMS — rendered by cart.js -->
+        <div class="col-lg-8">
+          <div id="cart-items-container">
+            <!-- populated by EGCart.renderCartPage() -->
+          </div>
+
+          <!-- Subscribe prompt -->
+          <div class="subscribe-prompt mt-4">
+            <div class="subscribe-prompt-text">
+              <div class="subscribe-prompt-title">Save 15% — subscribe instead</div>
+              <div class="subscribe-prompt-sub">Get these flavors delivered automatically. Pause or cancel anytime.</div>
+            </div>
+            <div class="subscribe-prompt-actions">
+              <a href="subscribe.html" class="btn-subscribe-yes">Set Up Subscription →</a>
+              <button class="btn-subscribe-no" onclick="this.closest('.subscribe-prompt').style.display='none'">No thanks</button>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <a href="shop.html" style="font-size:var(--text-sm);color:var(--muted);text-decoration:none;">← Continue Shopping</a>
+          </div>
+        </div>
+
+        <!-- ORDER SUMMARY — rendered by cart.js -->
+        <div class="col-lg-4">
+          <div id="cart-summary-container"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+   <!-- FAQ CTA -->
+<div class="faq-cta-bar">
+  <div class="container">
+    <a href="faq.html" class="btn-faq-cta">Questions? Visit our FAQ</a>
+  </div>
+</div>
+    <!-- FOOTER -->
+  <footer class="eg-footer" aria-label="Site footer">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="row g-5">
+        <div class="col-lg-4">
+           <img src="logos/eg-full-beige.svg" alt="Emilia's Graces" class="footer-logo" />
+          <p class="footer-tagline">Small-batch, certified gluten-free granola made with whole ingredients and genuine care.</p>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="#" class="social-icon" aria-label="Pinterest">📌</a>
+          </div>
+          <div class="footer-gf-badge">🌾 Certified Gluten-Free</div>
+        </div>
+        <div class="col-sm-4 col-lg-2 offset-lg-1">
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Flavors</a></li>
+            <li><a href="products/creme-brulee.html">Creme Brulee</a></li>
+            <li><a href="products/maple-cinnamon.html">Maple Cinnamon</a></li>
+            <li><a href="products/maple-pecan.html">Maple Pecan</a></li>
+            <li><a href="products/happy-hemp.html">Happy Hemp</a></li>
+            <li><a href="products/health-nut.html">Health Nut</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html">Meet Emilia</a></li>
+            <li><a href="wholesale.html">Wholesale</a></li>
+            <li><a href="about.html">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-4 col-lg-2">
+          <div class="footer-col-title">Info</div>
+          <ul class="footer-links">
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Allergen Info</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="cart.js"></script>
+  <script>
+    const nav = document.querySelector('.eg-navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+  </script>
+</body>
+</html>
